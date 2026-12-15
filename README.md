@@ -372,6 +372,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - File management
   - Project creation
 
+- [CancelYourSaaS](https://cancelyoursaas.com) - Six free MIT-licensed MCP servers for Claude that clip videos into shorts, make TikTok slideshows and write SEO articles.
+  - Run on your own computer, install from npm with npx
+  - Hookcut, Slidecut, Publishr, SEO MCP, AI Detector and X MCP
+  - Free and open source (source: https://github.com/CancelYourSaas)
+
 ### Tools
 
 - [Claude API Proxy](https://github.com/anthropics/anthropic-proxy) - API gateway
