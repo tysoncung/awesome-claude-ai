@@ -277,6 +277,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Evidence synthesis
   - Citations
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Evidence-based 15-language health directory, 41 clinical calculators, 5 installable `SKILL.md` skills, and zero-auth Remote MCP server for Claude
+  - 5 installable Claude Skills (`SKILL.md`) and `.claude-plugin/marketplace.json` for medical Q&A, lab interpretation, and nutrition planning
+  - Zero-auth Remote Streamable HTTP MCP (`https://healthvietnam.com/mcp`) exposing 5 read-only clinical tools and 37 stateless calculators
+  - CC BY 4.0 open directory across 28 specialties and 961 A-Z topics; informational and non-diagnostic
+
 ### Business & Productivity
 
 - [Zapier](https://zapier.com/apps/claude) - Workflow automation
