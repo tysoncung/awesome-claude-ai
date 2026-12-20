@@ -384,6 +384,9 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Model comparison
   - Pricing calculator
 
+- [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) - Rust CLI compressing prompts/context so Claude limits last longer (87.8% benchmark saving).
+  - Safe and aggressive compression modes, token estimates, and chat summarization
+  - Runs locally with no account, API key, or telemetry
 - [Claude Prompt Manager](https://github.com/anthropic-tools/prompt-manager) - Organize prompts
   - Version control
   - Testing
