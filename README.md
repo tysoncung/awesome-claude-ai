@@ -293,6 +293,7 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Direct messages
   - Channel summaries
   - Team collaboration
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Integrations
 
