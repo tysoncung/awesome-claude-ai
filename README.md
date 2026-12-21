@@ -260,6 +260,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Built for Claude and ChatGPT
   - Downloadable skill files for Claude Code and Projects
 
+- [Seedance plugin by Ace Data Cloud](https://github.com/AceDataCloud/Skills/tree/main/claude-plugins/seedance-by-ace-data-cloud) - Claude Code plugin for Seedance video generation and task retrieval.
+  - Install through the Ace Data Cloud plugin marketplace.
+  - Verify tool discovery with the read-only model list.
+  - Video generation uses a metered Ace Data Cloud API account.
+
 ### Research & Analysis
 
 - [Perplexity](https://www.perplexity.ai/) - AI search engine
