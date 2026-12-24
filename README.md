@@ -389,6 +389,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Testing
   - Sharing
 
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory layer shared by Claude Code and other AI Agents such as Codex and Cursor.
+  - Stdio MCP server, Skill and hooks for Claude Code
+  - Memory saved in one Agent can be recalled in another
+  - Works across computers and sessions
+
 ### Experiments
 
 - [Claude with Vision](https://github.com/anthropics/anthropic-cookbook/tree/main/vision) - Image analysis examples
