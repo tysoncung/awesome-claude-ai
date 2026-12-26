@@ -122,6 +122,9 @@ Claude is Anthropic's family of large language models known for safety, accuracy
 - [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) - Code examples and guides
 - [Claude Rate Limiter](https://github.com/anthropics/anthropic-sdk-python/tree/main/examples) - Rate limiting examples
 - [Token Counter](https://github.com/anthropics/anthropic-tokenizer) - Count tokens for Claude models
+- [MixAI](https://imixai.xyz/) - Paid third-party gateway for Claude models
+  - Supports Anthropic Messages and OpenAI Chat Completions for selected Claude models
+  - Lists supported request formats and prices by routing group in the [model catalog](https://imixai.xyz/pricing)
 - [MartLLM](https://martllm.com) - Paid API marketplace with an Anthropic-compatible endpoint for Claude models (also OpenAI-compatible); works with the Anthropic SDK and Claude Code
 
 ## Developer Tools
