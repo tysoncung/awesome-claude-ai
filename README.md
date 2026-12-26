@@ -297,7 +297,7 @@ Claude is Anthropic's family of large language models known for safety, accuracy
 - [AskSERP](https://askserp.com/) - Hosted MCP server that gives Claude read-only access to Google Search Console, Google Analytics and Bing Webmaster data.
   - Remote MCP server for Claude and Claude Code, signed in with Google
   - Finds queries in positions 4 to 20 and reports traffic in plain words
-  - Paid: 15 free lookups, then $99 once
+  - Paid: 15 free lookups, then a one-time payment
 
 ## Integrations
 
