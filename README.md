@@ -186,6 +186,13 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Code blocks
   - One-click export
 
+- [ChatFerret](https://chatferret.com/) - Browser extension for Chrome and Edge that adds local full-text search to Claude.ai chat history.
+  - Folders for organizing Claude conversations
+  - Prompt library and prompt queue
+  - Export to Markdown, JSON and ZIP
+  - Chats never leave the browser
+  - Freemium
+
 ## Prompt Engineering
 
 ### Guides & Resources
