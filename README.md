@@ -321,6 +321,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
 
 ### Frameworks
 
+- [NENE Video Remote MCP](https://nene.video/can-claude-make-videos) - Zero-auth hosted Streamable HTTP MCP server for 60fps programmatic motion graphics
+  - Remote MCP endpoint (`https://mcp.nene.video/mcp`) with 5 read-only tools
+  - Generates storyboards and self-contained HTML/CSS/JS motion scenes for Claude Code & Claude Desktop
+  - Free read-only planning tier; no local Chromium or FFmpeg required
+
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous agents
   - Claude support
   - Goal-oriented
