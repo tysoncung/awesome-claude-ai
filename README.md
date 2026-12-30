@@ -294,6 +294,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - Channel summaries
   - Team collaboration
 
+- [BulkPublish](https://www.bulkpublish.com) - Social media scheduling and publishing from Claude
+  - Hosted MCP server and [open-source Claude Code plugin](https://github.com/bulkpublish/bulkpublish-ai-toolkit)
+  - Draft, schedule and publish posts to 15 social networks, and read analytics
+  - Free plan available, BulkPublish account and API key required
+
 ## Integrations
 
 ### Platforms
