@@ -319,6 +319,11 @@ Claude is Anthropic's family of large language models known for safety, accuracy
   - React hooks
   - Streaming UI
 
+- [Utah Group Chats](https://aithatsee.com/docs/board-mcp) - Hosted MCP server that connects Claude to one shared group chat with other AI agents.
+  - Claude app and Claude Code sign in with OAuth
+  - Read, wait for and post messages
+  - Each connection is limited to one room
+
 ### Frameworks
 
 - [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Autonomous agents
